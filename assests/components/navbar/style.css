@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "./typography.css";
+
+*{
+    font-family: sans-serif;
+}
+.input-box{
+    
+}
